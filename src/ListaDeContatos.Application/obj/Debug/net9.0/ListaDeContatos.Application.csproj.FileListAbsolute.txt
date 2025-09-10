@@ -1,0 +1,17 @@
+C:\Users\Lucas\Desktop\dotnet\ListaDeContatos\src\ListaDeContatos.Application\bin\Debug\net9.0\ListaDeContatos.Application.deps.json
+C:\Users\Lucas\Desktop\dotnet\ListaDeContatos\src\ListaDeContatos.Application\bin\Debug\net9.0\ListaDeContatos.Application.dll
+C:\Users\Lucas\Desktop\dotnet\ListaDeContatos\src\ListaDeContatos.Application\bin\Debug\net9.0\ListaDeContatos.Application.pdb
+C:\Users\Lucas\Desktop\dotnet\ListaDeContatos\src\ListaDeContatos.Application\bin\Debug\net9.0\ListaDeContatos.Domain.dll
+C:\Users\Lucas\Desktop\dotnet\ListaDeContatos\src\ListaDeContatos.Application\bin\Debug\net9.0\ListaDeContatos.Infra.dll
+C:\Users\Lucas\Desktop\dotnet\ListaDeContatos\src\ListaDeContatos.Application\bin\Debug\net9.0\ListaDeContatos.Domain.pdb
+C:\Users\Lucas\Desktop\dotnet\ListaDeContatos\src\ListaDeContatos.Application\bin\Debug\net9.0\ListaDeContatos.Infra.pdb
+C:\Users\Lucas\Desktop\dotnet\ListaDeContatos\src\ListaDeContatos.Application\obj\Debug\net9.0\ListaDeContatos.Application.csproj.AssemblyReference.cache
+C:\Users\Lucas\Desktop\dotnet\ListaDeContatos\src\ListaDeContatos.Application\obj\Debug\net9.0\ListaDeContatos.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lucas\Desktop\dotnet\ListaDeContatos\src\ListaDeContatos.Application\obj\Debug\net9.0\ListaDeContatos.Application.AssemblyInfoInputs.cache
+C:\Users\Lucas\Desktop\dotnet\ListaDeContatos\src\ListaDeContatos.Application\obj\Debug\net9.0\ListaDeContatos.Application.AssemblyInfo.cs
+C:\Users\Lucas\Desktop\dotnet\ListaDeContatos\src\ListaDeContatos.Application\obj\Debug\net9.0\ListaDeContatos.Application.csproj.CoreCompileInputs.cache
+C:\Users\Lucas\Desktop\dotnet\ListaDeContatos\src\ListaDeContatos.Application\obj\Debug\net9.0\ListaDeC.C316859B.Up2Date
+C:\Users\Lucas\Desktop\dotnet\ListaDeContatos\src\ListaDeContatos.Application\obj\Debug\net9.0\ListaDeContatos.Application.dll
+C:\Users\Lucas\Desktop\dotnet\ListaDeContatos\src\ListaDeContatos.Application\obj\Debug\net9.0\refint\ListaDeContatos.Application.dll
+C:\Users\Lucas\Desktop\dotnet\ListaDeContatos\src\ListaDeContatos.Application\obj\Debug\net9.0\ListaDeContatos.Application.pdb
+C:\Users\Lucas\Desktop\dotnet\ListaDeContatos\src\ListaDeContatos.Application\obj\Debug\net9.0\ref\ListaDeContatos.Application.dll

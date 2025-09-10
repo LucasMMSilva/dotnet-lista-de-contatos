@@ -1,0 +1,72 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "ListaDeContatos.Presentation/1.0.0": {
+        "dependencies": {
+          "ListaDeContatos.Application": "1.0.0"
+        },
+        "runtime": {
+          "ListaDeContatos.Presentation.dll": {}
+        }
+      },
+      "ListaDeContatos.Application/1.0.0": {
+        "dependencies": {
+          "ListaDeContatos.Domain": "1.0.0",
+          "ListaDeContatos.Infra": "1.0.0"
+        },
+        "runtime": {
+          "ListaDeContatos.Application.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "ListaDeContatos.Domain/1.0.0": {
+        "runtime": {
+          "ListaDeContatos.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "ListaDeContatos.Infra/1.0.0": {
+        "dependencies": {
+          "ListaDeContatos.Domain": "1.0.0"
+        },
+        "runtime": {
+          "ListaDeContatos.Infra.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ListaDeContatos.Presentation/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ListaDeContatos.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ListaDeContatos.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ListaDeContatos.Infra/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

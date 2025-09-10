@@ -1,0 +1,11 @@
+C:\Users\Lucas\Desktop\dotnet\ListaDeContatos\src\ListaDeContatos.Domain\bin\Debug\net9.0\ListaDeContatos.Domain.deps.json
+C:\Users\Lucas\Desktop\dotnet\ListaDeContatos\src\ListaDeContatos.Domain\bin\Debug\net9.0\ListaDeContatos.Domain.dll
+C:\Users\Lucas\Desktop\dotnet\ListaDeContatos\src\ListaDeContatos.Domain\bin\Debug\net9.0\ListaDeContatos.Domain.pdb
+C:\Users\Lucas\Desktop\dotnet\ListaDeContatos\src\ListaDeContatos.Domain\obj\Debug\net9.0\ListaDeContatos.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lucas\Desktop\dotnet\ListaDeContatos\src\ListaDeContatos.Domain\obj\Debug\net9.0\ListaDeContatos.Domain.AssemblyInfoInputs.cache
+C:\Users\Lucas\Desktop\dotnet\ListaDeContatos\src\ListaDeContatos.Domain\obj\Debug\net9.0\ListaDeContatos.Domain.AssemblyInfo.cs
+C:\Users\Lucas\Desktop\dotnet\ListaDeContatos\src\ListaDeContatos.Domain\obj\Debug\net9.0\ListaDeContatos.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Lucas\Desktop\dotnet\ListaDeContatos\src\ListaDeContatos.Domain\obj\Debug\net9.0\ListaDeContatos.Domain.dll
+C:\Users\Lucas\Desktop\dotnet\ListaDeContatos\src\ListaDeContatos.Domain\obj\Debug\net9.0\refint\ListaDeContatos.Domain.dll
+C:\Users\Lucas\Desktop\dotnet\ListaDeContatos\src\ListaDeContatos.Domain\obj\Debug\net9.0\ListaDeContatos.Domain.pdb
+C:\Users\Lucas\Desktop\dotnet\ListaDeContatos\src\ListaDeContatos.Domain\obj\Debug\net9.0\ref\ListaDeContatos.Domain.dll

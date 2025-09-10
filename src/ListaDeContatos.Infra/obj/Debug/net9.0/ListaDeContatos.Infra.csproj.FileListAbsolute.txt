@@ -1,0 +1,15 @@
+C:\Users\Lucas\Desktop\dotnet\ListaDeContatos\src\ListaDeContatos.Infra\bin\Debug\net9.0\ListaDeContatos.Infra.deps.json
+C:\Users\Lucas\Desktop\dotnet\ListaDeContatos\src\ListaDeContatos.Infra\bin\Debug\net9.0\ListaDeContatos.Infra.dll
+C:\Users\Lucas\Desktop\dotnet\ListaDeContatos\src\ListaDeContatos.Infra\bin\Debug\net9.0\ListaDeContatos.Infra.pdb
+C:\Users\Lucas\Desktop\dotnet\ListaDeContatos\src\ListaDeContatos.Infra\obj\Debug\net9.0\ListaDeContatos.Infra.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lucas\Desktop\dotnet\ListaDeContatos\src\ListaDeContatos.Infra\obj\Debug\net9.0\ListaDeContatos.Infra.AssemblyInfoInputs.cache
+C:\Users\Lucas\Desktop\dotnet\ListaDeContatos\src\ListaDeContatos.Infra\obj\Debug\net9.0\ListaDeContatos.Infra.AssemblyInfo.cs
+C:\Users\Lucas\Desktop\dotnet\ListaDeContatos\src\ListaDeContatos.Infra\obj\Debug\net9.0\ListaDeContatos.Infra.csproj.CoreCompileInputs.cache
+C:\Users\Lucas\Desktop\dotnet\ListaDeContatos\src\ListaDeContatos.Infra\obj\Debug\net9.0\ListaDeContatos.Infra.dll
+C:\Users\Lucas\Desktop\dotnet\ListaDeContatos\src\ListaDeContatos.Infra\obj\Debug\net9.0\refint\ListaDeContatos.Infra.dll
+C:\Users\Lucas\Desktop\dotnet\ListaDeContatos\src\ListaDeContatos.Infra\obj\Debug\net9.0\ListaDeContatos.Infra.pdb
+C:\Users\Lucas\Desktop\dotnet\ListaDeContatos\src\ListaDeContatos.Infra\obj\Debug\net9.0\ref\ListaDeContatos.Infra.dll
+C:\Users\Lucas\Desktop\dotnet\ListaDeContatos\src\ListaDeContatos.Infra\bin\Debug\net9.0\ListaDeContatos.Domain.dll
+C:\Users\Lucas\Desktop\dotnet\ListaDeContatos\src\ListaDeContatos.Infra\bin\Debug\net9.0\ListaDeContatos.Domain.pdb
+C:\Users\Lucas\Desktop\dotnet\ListaDeContatos\src\ListaDeContatos.Infra\obj\Debug\net9.0\ListaDeContatos.Infra.csproj.AssemblyReference.cache
+C:\Users\Lucas\Desktop\dotnet\ListaDeContatos\src\ListaDeContatos.Infra\obj\Debug\net9.0\ListaDeC.BE163627.Up2Date
